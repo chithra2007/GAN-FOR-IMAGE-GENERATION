@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+
+<body style="
+    text-align:center;
+    font-family:Arial;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color:white;
+">
+
+<div style="
+    background:white;
+    color:black;
+    width:60%;
+    margin:auto;
+    margin-top:80px;
+    padding:30px;
+    border-radius:15px;
+">
+
+<h2>Generated Image</h2>
+
+<img src="{{ output_image }}" width="300">
+
+<br><br>
+
+<a href="/discriminator">
+    <button style="padding:10px 20px;">Check Real / Fake</button>
+</a>
+
+<br><br>
+
+<a href="/upload">
+    <button style="padding:10px 20px; background:gray; color:white;">Try Again</button>
+</a>
+
+</div>
+
+</body>
+</html>

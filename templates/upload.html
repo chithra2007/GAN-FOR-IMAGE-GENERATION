@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload</title>
+</head>
+
+<body style="
+    text-align:center;
+    font-family:Arial;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color:white;
+">
+
+<div style="
+    background:white;
+    color:black;
+    width:60%;
+    margin:auto;
+    margin-top:80px;
+    padding:30px;
+    border-radius:15px;
+">
+
+<h2>Upload Image</h2>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <input type="file" name="image" required>
+    <br><br>
+
+    <input type="number" name="epoch" placeholder="Enter Epoch">
+    <br><br>
+
+    <button type="submit" style="
+        padding:10px 20px;
+        background:green;
+        color:white;
+        border:none;
+        border-radius:10px;
+    ">
+        OK
+    </button>
+
+</form>
+
+</div>
+
+</body>
+</html>
